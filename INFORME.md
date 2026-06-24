@@ -8,7 +8,6 @@ HospitalTriajeInteligente: sistema multiagente para triaje medico colaborativo u
 
 - Integrante 1: Ronald Bautista Morales
 - Integrante 2: Ayder Huasacca Huaraca
-- Integrante 3:
 
 ## 3. Resumen
 
