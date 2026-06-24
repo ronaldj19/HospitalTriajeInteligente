@@ -1,0 +1,7 @@
+target/
+*.class
+.classpath
+.project
+.settings/
+APDescription.txt
+MTPs-Main-Container.txt
